@@ -1,0 +1,56 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+.start-screen-container{
+    position: fixed; /* makes it stay on top */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-content: center;
+
+    background-color: rgba(0, 0, 0, 0.7); /* semi-transparent gray overlay */
+    color: white;
+    z-index: 1000;
+    gap: 20px;
+}
+
+.game-name-container, .start-button-container{
+    align-self: center;
+}
+
+.start-button-container button{
+    height: 2rem;
+    width: 5rem;
+    padding: 0.25rem 0.5rem;
+    font-size: 1rem;
+    background-color: #5F9EA0;
+    color: white;
+    border: none;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.start-button-container button:hover{
+    background-color: #5F8575;
+}
+
+.game-container{
+    height: 100vh;
+    width: 100vw;
+}
+
+#game-canvas{
+    height: 100%;
+    width: 100%;
+    background-color: #f1f2f6;
+    align-self: center;
+    justify-self: center;
+    image-rendering: pixelated;
+}
